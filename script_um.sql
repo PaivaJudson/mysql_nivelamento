@@ -90,3 +90,5 @@ WHERE Marca_Produto IN (
     FROM marcas
 );
 
+# Excluindo a tabela temporária
+DROP TEMPORARY TABLE Marcas;
